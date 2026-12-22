@@ -1,8 +1,8 @@
 # Open fixes: liranzehavi.com
 
 ## Go-live
-- [ ] Add liranzehavi.com in Vercel → Settings → Domains (+ www redirect)
-- [ ] Wix DNS: A @ → 216.198.79.1 · CNAME www → ab07391ad3a3fcd8.vercel-dns-017.com
+- [x] Add liranzehavi.com in Vercel → Settings → Domains (+ www redirect)
+- [x] Wix DNS: A @ → 216.198.79.1 · CNAME www → ab07391ad3a3fcd8.vercel-dns-017.com
 
 ## Missing material
 - [ ] Images: ellr.jpg, commbox.jpg, invisible-work.jpg
