@@ -20,3 +20,4 @@
 - [x] Tzili essay (tzili.html) with the 1926 ad
 - [ ] Who scored the eval answers (CommBox)
 - [ ] Later: CommBox interaction, animations, fuller Torq story
+- [x] 30-second scan: cases, side projects and garage collapsed to hook + outcome, full story on click

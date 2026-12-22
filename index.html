@@ -46,7 +46,7 @@ h3{font-size:clamp(24px,2.6vw,30px)}
 .li{display:inline-flex;align-items:center;gap:8px}
 /* hero */
 .hero{margin-top:24px;display:grid;grid-template-columns:300px 1fr}
-.hero-id{grid-column:1/-1;display:grid;grid-template-columns:2.4fr 1.1fr 1fr 1fr;border-bottom:2px solid var(--g)}
+.hero-id{grid-column:1/-1;display:grid;grid-template-columns:2.4fr 1.1fr 1fr;border-bottom:2px solid var(--g)}
 .hero-id>div{padding:11px 22px}.hero-id .lb{margin-bottom:1px}.hero-id>div+div{border-left:2px solid var(--g)}
 .hero-line{font-weight:700;align-self:center}
 .who{font-size:21px;font-weight:800;line-height:1.35;margin:0 0 10px}
@@ -101,6 +101,26 @@ h3{font-size:clamp(24px,2.6vw,30px)}
 .more .case{border-top:2px solid var(--g)}
 .more .case:not(.lead) .body{max-width:820px}
 @media (max-width:760px){.more summary{display:grid;grid-template-columns:1fr auto}.more summary::after{grid-column:2;grid-row:1/3}.ms{grid-column:1}}
+.scan{flex:1}.scan p{margin:0;font-size:18px;max-width:560px}
+.out{margin-top:auto;padding-top:6px}.out .num{color:var(--g)}.out .vl{margin-top:6px}
+.lead .scan{display:grid;grid-template-columns:1.6fr 1fr;align-items:end}.lead .scan h3{grid-column:1/-1}
+.deep summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:12px;padding:15px 22px;background:var(--t);border-top:6px solid var(--o);font-weight:800;font-size:18px}
+.deep summary::-webkit-details-marker{display:none}
+.deep summary::after{content:"\2192"}
+.deep[open] summary::after{content:"\2193"}
+.deep summary:hover{text-decoration:underline}
+.deep .note{border-top:0;background:none;padding:0;margin:0}
+.deep+.foot{border-top:2px solid var(--g)}
+@media (max-width:900px){.lead .scan{grid-template-columns:1fr}}
+@media (max-width:640px){
+.sec{margin-top:64px}
+.wrap{padding:0 18px}
+.meta{padding:11px 18px;gap:0 10px}.meta>div{flex:0 1 auto!important;padding:0;border:0!important}.meta .lb{display:none}.meta .vl{font-size:15px}
+.meta>div+div .vl::before{content:"/ ";opacity:.6}
+.body{padding:20px 18px}
+.tools>div{padding:16px 18px}
+.gar summary{padding:14px 18px}.gar .status{grid-column:1}
+}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--o);outline-offset:3px}
 .talk{margin-top:80px;text-align:center}
 .career{margin-top:28px}
@@ -132,16 +152,13 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--o);outline-offset:
 .tools a{display:inline-block;margin-top:10px;font-weight:800;font-size:15px}
 @media (max-width:760px){.tools{grid-template-columns:1fr}.tools>div:nth-child(even){border-left:0}.tools>div:nth-last-child(2){border-bottom:2px solid var(--g)}}
 /* garage */
-.gar>div{display:grid;grid-template-columns:200px 1fr 170px;border-top:2px solid var(--g)}
-.gar>div:first-child{border-top:0}
-.gar>div>*{padding:18px}
-.gar>div>*+*{border-left:2px solid var(--g)}
-.gar img{border:2px solid var(--g);aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%}
-.gar .ph{border:2px dashed var(--g);aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;text-align:center;padding:8px}
-.gar h4{margin:0 0 6px;font-size:20px;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
-.gar p{margin:0}
-.gar .learn{margin-top:10px;font-weight:700}
-@media (max-width:760px){.gar>div{grid-template-columns:1fr}.gar>div>*+*{border-left:0;border-top:2px dashed rgba(15,74,60,.35)}}
+.gar details:first-child{border-top:0}
+.gar .mt{flex-basis:290px}.gar .status{flex:0 0 130px}
+.gd{display:grid;grid-template-columns:320px 1fr;gap:24px;padding:18px 18px 24px;align-items:start}
+.gd.noimg{grid-template-columns:1fr}
+.gd img{width:100%}
+.gd p{margin:0;max-width:620px}.gd .learn{margin-top:10px;font-weight:700}
+@media (max-width:760px){.gd{grid-template-columns:1fr}}
 /* about */
 .about{display:grid;grid-template-columns:1fr 1.6fr}
 .about-img{padding:20px;border-right:2px solid var(--g)}
@@ -161,6 +178,11 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--o);outline-offset:
 @media (max-width:760px){.writing{grid-template-columns:1fr}.writing-h{border-right:0;border-bottom:2px solid var(--g)}}
 footer{margin:60px 0 50px;padding-top:22px;border-top:2px solid var(--g);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-weight:700}
 footer nav{display:flex;gap:20px;flex-wrap:wrap}
+@media (max-width:640px){
+.crow{grid-template-columns:110px 1fr}.crow .logo{grid-row:1/3;padding:10px}.crow .logo img{max-width:88px}
+.crow>div:last-child{grid-column:2;border-left:2px solid var(--g);border-top:0;padding-top:0}.crow .cy{padding-bottom:2px}
+.crow .cl{font-size:16px;line-height:1.4}
+}
 </style>
 </head>
 <body>
@@ -190,7 +212,6 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <div class="hero-line">The CV has the jobs. This page has what's behind them.</div>
 <div><span class="lb">Based in</span><span class="vl">Even Yehuda, Israel</span></div>
 <div><span class="lb">Status</span><span class="vl">Open to work</span></div>
-<div><span class="lb">In product since</span><span class="vl">2007</span></div>
 </div>
 <div class="hero-art">
 <img src="img/liran.jpg" width="540" height="855" alt="Illustration of Liran sitting on a chair with an espresso cup, wearing an orange hoodie">
@@ -198,7 +219,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <div class="hero-main">
 <h1>I get products <span style="white-space:nowrap">unstuck.</span></h1>
 <div><p class="who">Senior AI Product Manager, former founder, industrial designer.</p>
-<p class="statement">I'm fascinated by the gap between what people say, what they do, and what they actually need. Some of my best product decisions started with a conversation, a small observation, or a question I couldn't let go of.</p></div>
+<p class="statement">I've been building products since 2007. Some from scratch, some that needed a new direction. Figuring out which is usually the harder part.</p></div>
 <div class="ctas"><a class="btn btn-o" href="#work">Explore my work</a><a class="btn" href="mailto:liranzzz@gmail.com">Let's talk</a></div>
 </div>
 </section>
@@ -215,40 +236,56 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 
 <article class="case lead b">
 <div class="meta"><div><span class="lb">Company</span><span class="vl">CommBox · Conversational AI for enterprise</span></div><div><span class="lb">Role</span><span class="vl">Founding AI PM</span></div><div><span class="lb">Years</span><span class="vl">2022–2026</span></div></div>
-<div class="body">
+<div class="body scan">
 <h3>When is an AI agent ready to meet a customer?</h3>
-<div><span class="lb">The problem</span><span class="vl" style="font-weight:500">Even small customers took 7–9 weeks to go live, and nobody could say when a customer's AI was actually ready.</span></div>
-<div class="note"><span class="lb">Field note 01 · What changed my mind</span><p>The bottleneck wasn't the model. We kept tweaking prompts. Accuracy wouldn't pass 85% until we upgraded the knowledge base itself. The answers were only as good as what we fed in.</p></div>
+<p>Even small customers took 7–9 weeks to go live, and nobody could say when a customer's AI was actually ready.</p>
+<div class="out"><span class="num">3 weeks</span><span class="vl">Panasonic went live, with a 60K-record site crawl</span></div>
+</div>
+<details class="deep"><summary>What changed my mind</summary>
+<div class="body">
+<div class="note"><span class="lb">Field note 01</span><p>The bottleneck wasn't the model. We kept tweaking prompts. Accuracy wouldn't pass 85% until we upgraded the knowledge base itself. The answers were only as good as what we fed in.</p></div>
 <div><span class="lb">The decision</span><span class="vl" style="font-weight:500">Fix the input, then measure it. Content gets adapted at ingestion, and a live eval turns each customer's 20–200 recurring questions into a test set, with an 85% bar before go-live.</span></div>
 <div><span class="lb">Why 85%</span><span class="vl" style="font-weight:500">Below that, customers wouldn't take it. And it was close enough to reach without holding up the launch. The last 5–7% are edge cases you never fully cover, so I could commit to 95% within nine months, give or take, as content and models kept changing.</span></div>
 <div><span class="lb">The result</span><span class="vl" style="font-weight:500">Panasonic, with a 60K-record site crawl, went live in 3 weeks. 14 of the 15 customers in the Early Adopters program I ran hands-on stayed and went live.</span></div>
 </div>
+</details>
 </article>
 
 <div class="grid2" style="margin-top:28px">
 
 <article class="case b">
 <div class="meta"><div><span class="lb">Company</span><span class="vl">PRES Global · Ticketing</span></div><div><span class="lb">Role</span><span class="vl">Design, UX &amp; Product</span></div><div><span class="lb">Time</span><span class="vl">15 days</span></div></div>
-<div class="body">
+<div class="body scan">
 <h3>The queue was caused by a wrist movement</h3>
+<p>Long lines at the door of theaters and cinemas, and ticket scanners that had to be set up one by one.</p>
+<div class="out"><span class="num">2 hours</span><span class="vl">of training and staff were ready. Zero device setup.</span></div>
+</div>
+<details class="deep"><summary>What changed my mind</summary>
+<div class="body">
 <img class="shot contain" src="img/pres-access-control.jpg" alt="Access control app screens and flow for cinema entrances">
 <div><span class="lb">The problem</span><span class="vl" style="font-weight:500">Theaters and cinemas used third-party ticket scanners: no integration, constant connectivity required, set up device by device. Long lines at the door.</span></div>
-<div class="note"><span class="lb">Field note 02 · What changed my mind</span><p>I stood at the gate with the staff. On some devices the scanner faced away from the screen, so after every ticket they turned the phone around to check. A tiny gesture, repeated a few hundred times, was the line.</p></div>
+<div class="note"><span class="lb">Field note 02</span><p>I stood at the gate with the staff. On some devices the scanner faced away from the screen, so after every ticket they turned the phone around to check. A tiny gesture, repeated a few hundred times, was the line.</p></div>
 <div><span class="lb">The decision</span><span class="vl" style="font-weight:500">An app inside our own system, ready after login and working offline. And a full-screen green or red flash that reflects off the white ticket, so nobody turns the device around.</span></div>
 <div><span class="lb">The result</span><span class="vl" style="font-weight:500">No setup at all, staff ready after 2 hours of training. Running in cinemas and theaters across Israel.</span></div>
 </div>
+</details>
 </article>
 
 <article class="case b">
 <div class="meta"><div><span class="lb">Company</span><span class="vl">vCita · SMB CRM</span></div><div><span class="lb">Role</span><span class="vl">Product &amp; UX</span></div><div><span class="lb">Budget</span><span class="vl">5 dev days</span></div></div>
-<div class="body">
+<div class="body scan">
 <h3>Quick actions for a quick start</h3>
+<p>About 65% of new customers barely used the product in their first six months, then cancelled.</p>
+<div class="out"><span class="num">+12%</span><span class="vl">engagement for new customers in their first week</span></div>
+</div>
+<details class="deep"><summary>What changed my mind</summary>
+<div class="body">
 <img class="shot contain" src="img/vcita-quick-actions.jpg" alt="The vCita quick actions menu, collapsed and expanded, in the navigation panel">
-<div><span class="lb">The problem</span><span class="vl" style="font-weight:500">About 65% of new customers barely used the product in their first six months, then cancelled.</span></div>
-<div class="note"><span class="lb">Field note 03 · What changed my mind</span><p>We assumed personal onboarding by customer success was the safety net. The data said otherwise: customers onboarded by CS churned about 13% more than those who onboarded themselves. They'd watched someone else use the product, then didn't know where to start.</p></div>
+<div class="note"><span class="lb">Field note 03</span><p>We assumed personal onboarding by customer success was the safety net. The data said otherwise: customers onboarded by CS churned about 13% more than those who onboarded themselves. They'd watched someone else use the product, then didn't know where to start.</p></div>
 <div><span class="lb">The decision</span><span class="vl" style="font-weight:500">No new features, no UI redesign. One quick-actions menu reachable from any screen: 6 most-used actions, 3 power-user actions, 3 pro features nobody knew existed.</span></div>
 <div><span class="lb">The result</span><span class="vl" style="font-weight:500">+12% engagement for new customers in week one. −6% support calls. +5% use of advanced features.</span></div>
 </div>
+</details>
 </article>
 
 </div>
@@ -305,7 +342,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 
 <section class="sec" id="built">
 <h2>Things I build when nobody asked</h2>
-<p class="sec-sub">Side projects, built with Claude, Codex, Gemini and Lovable. Not all of them work. That's the point of the next two sections.</p>
+<p class="sec-sub">Side projects, built with Claude, Codex, Gemini and Lovable. Not all of them work. That's the point.</p>
 <div class="grid3">
 
 <article class="case b">
@@ -314,9 +351,11 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <h3>Tzili · צילי</h3>
 <img class="shot" src="img/zunder-ad.jpg" width="768" height="432" alt="1926 German newspaper ad: M. Zünder, Markt, Ecke Wilhelmstraße, Weine + Spirituosen, Tabakwaren">
 <div><span class="vl" style="font-weight:500">A research companion for tracing family roots, named after my grandmother.</span></div>
-<div class="note"><span class="lb">Why I couldn't let it go</span><p>After weeks of digging with an AI, I found a 1926 newspaper ad for my great-grandfather's liquor store. Then came the wall: archives block AI, and most records were never digitized.</p></div>
-<div><span class="lb">The decision</span><span class="vl" style="font-weight:500">Stop trying to make the AI the researcher. You search, it reads what you bring back and grows the family map.</span></div>
 </div>
+<details class="deep"><summary>Why I couldn't let it go</summary>
+<div class="body"><div class="note"><p>After weeks of digging with an AI, I found a 1926 newspaper ad for my great-grandfather's liquor store. Then came the wall: archives block AI, and most records were never digitized.</p></div>
+<div><span class="lb">The decision</span><span class="vl" style="font-weight:500">Stop trying to make the AI the researcher. You search, it reads what you bring back and grows the family map.</span></div></div>
+</details>
 <div class="foot"><span class="status"><svg aria-hidden="true"><use href="#cup-half"/></svg>Half works</span><a href="tzili.html">Read the story →</a></div>
 </article>
 
@@ -326,8 +365,10 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <h3>CV Studio</h3>
 <img class="shot" src="img/cvstudio.jpg" alt="CV Studio's CV tailoring screen with a markdown CV and a PDF preview">
 <div><span class="vl" style="font-weight:500">A free, local-first AI workbench for job seekers: CV tailoring, interview prep and post-interview debriefs in one place.</span></div>
-<div class="note"><span class="lb">Why I couldn't let it go</span><p>I talked to dozens of job seekers. Every one of them was drowning in tabs and copy-paste. So was I.</p></div>
 </div>
+<details class="deep"><summary>Why I couldn't let it go</summary>
+<div class="body"><div class="note"><p>I talked to dozens of job seekers. Every one of them was drowning in tabs and copy-paste. So was I.</p></div></div>
+</details>
 <div class="foot"><span class="status"><svg aria-hidden="true"><use href="#cup-full"/></svg>Works · open source</span><a href="https://github.com/Liranzzz/cv-studio">GitHub →</a></div>
 </article>
 
@@ -337,8 +378,10 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <h3>Customagent</h3>
 <img class="shot" src="img/customagent.jpg" alt="Customagent's landing screen">
 <div><span class="vl" style="font-weight:500">A support AI the support manager configures alone: tone, guidance rules, knowledge sources, and a simulator to test a change before a customer sees it.</span></div>
-<div class="note"><span class="lb">Why I couldn't let it go</span><p>I spent a long time hand-editing hidden prompts for customers who didn't trust what they couldn't see. I wanted to know what happens when the manager holds the controls.</p></div>
 </div>
+<details class="deep"><summary>Why I couldn't let it go</summary>
+<div class="body"><div class="note"><p>I spent a long time hand-editing hidden prompts for customers who didn't trust what they couldn't see. I wanted to know what happens when the manager holds the controls.</p></div></div>
+</details>
 <div class="foot"><span class="status"><svg aria-hidden="true"><use href="#cup-empty"/></svg>Mockup. The logic is the point.</span></div>
 </article>
 
@@ -360,14 +403,26 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 
 <section class="sec" id="garage">
 <h2>The garage</h2>
-<p class="sec-sub">Half-built, parked, or killed. What matters here is the line in bold.</p>
-<div class="gar b">
-<div><div class="ph">No screen yet</div><div><h4>The vet clinic agent</h4><p>An agent on top of an old legacy system for veterinary clinics, so the staff get AI without anyone replacing the system. My current flagship, built in Codex.</p></div><div><span class="status"><svg aria-hidden="true"><use href="#cup-empty"/></svg>Brewing</span></div></div>
-<div><img src="img/bridgeit.jpg" alt="BridgeIt's landing screen"><div><h4>BridgeIt</h4><p>Not a marketplace, a confidence layer: every project tells you where it works and where it breaks.</p><p class="learn">What I learned: clear principles and a good idea still need someone in the field to sell them.</p></div><div><span class="status"><svg aria-hidden="true"><use href="#cup-empty"/></svg>Parked</span></div></div>
-<div><img src="img/catalyst.jpg" alt="The Connection Machine's landing screen"><div><h4>The Connection Machine</h4><p>Drop in concepts that have nothing to do with each other. It finds the bridge and turns it into a product idea, a post or a pitch.</p><p class="learn">What I learned: connecting two ideas is easy. Connecting them in a way that surprises you is a prompting problem I haven't cracked yet.</p></div><div><span class="status"><svg aria-hidden="true"><use href="#cup-half"/></svg>Half works</span></div></div>
-<div><img src="img/pmer.jpg" alt="PM.ER's pharmacy-style landing screen"><div><h4>PM.ER</h4><p>Emergency medication for product managers. For symptoms caused by meetings, alignment, stakeholders, and reality.</p><p class="learn">What I learned: satire is a product too. It needs a clear user, and I'm still deciding who that is.</p></div><div><span class="status"><svg aria-hidden="true"><use href="#cup-full"/></svg>Works</span></div></div>
-<div><img src="img/kitchen.jpg" alt="Kitchen OS recipe grid in Hebrew"><div><h4>Kitchen OS</h4><p>A family cookbook that reads well in Hebrew and English.</p><p class="learn">What I learned: the one feature I wanted most, recipes flowing in straight from AI, is the one still running on a workaround.</p></div><div><span class="status"><svg aria-hidden="true"><use href="#cup-half"/></svg>Half works</span></div></div>
-<div><img src="img/keeper.jpg" alt="The Keeper's landing screen"><div><h4>The Keeper</h4><p>Picks a balanced set from a photo shoot without losing the moments that tell the story.</p><p class="learn">What I learned: it kept returning generic picks. Choosing the best photos and telling a story are two different problems.</p></div><div><span class="status"><svg aria-hidden="true"><use href="#cup-spill"/></svg>Killed</span></div></div>
+<p class="sec-sub">Half-built, parked, or killed. The lesson is on the label. Open one for the rest.</p>
+<div class="more gar b">
+<details><summary><span class="mt">The vet clinic agent</span><span class="ms">My current flagship. AI on top of a system nobody has to replace.</span><span class="status"><svg aria-hidden="true"><use href="#cup-empty"/></svg>Brewing</span></summary>
+<div class="gd noimg"><div><p>An agent on top of an old legacy system for veterinary clinics, so the staff get AI without anyone replacing the system. My current flagship, built in Codex.</p></div></div>
+</details>
+<details><summary><span class="mt">BridgeIt</span><span class="ms">A good idea still needs someone in the field to sell it.</span><span class="status"><svg aria-hidden="true"><use href="#cup-empty"/></svg>Parked</span></summary>
+<div class="gd"><img src="img/bridgeit.jpg" alt="BridgeIt's landing screen"><div><p>Not a marketplace, a confidence layer: every project tells you where it works and where it breaks.</p><p class="learn">What I learned: clear principles and a good idea still need someone in the field to sell them.</p></div></div>
+</details>
+<details><summary><span class="mt">The Connection Machine</span><span class="ms">Connecting two ideas is easy. Surprising you isn't.</span><span class="status"><svg aria-hidden="true"><use href="#cup-half"/></svg>Half works</span></summary>
+<div class="gd"><img src="img/catalyst.jpg" alt="The Connection Machine's landing screen"><div><p>Drop in concepts that have nothing to do with each other. It finds the bridge and turns it into a product idea, a post or a pitch.</p><p class="learn">What I learned: connecting two ideas is easy. Connecting them in a way that surprises you is a prompting problem I haven't cracked yet.</p></div></div>
+</details>
+<details><summary><span class="mt">PM.ER</span><span class="ms">Satire is a product too.</span><span class="status"><svg aria-hidden="true"><use href="#cup-full"/></svg>Works</span></summary>
+<div class="gd"><img src="img/pmer.jpg" alt="PM.ER's pharmacy-style landing screen"><div><p>Emergency medication for product managers. For symptoms caused by meetings, alignment, stakeholders, and reality.</p><p class="learn">What I learned: satire is a product too. It needs a clear user, and I'm still deciding who that is.</p></div></div>
+</details>
+<details><summary><span class="mt">Kitchen OS</span><span class="ms">The feature I wanted most still runs on a workaround.</span><span class="status"><svg aria-hidden="true"><use href="#cup-half"/></svg>Half works</span></summary>
+<div class="gd"><img src="img/kitchen.jpg" alt="Kitchen OS recipe grid in Hebrew"><div><p>A family cookbook that reads well in Hebrew and English.</p><p class="learn">What I learned: the one feature I wanted most, recipes flowing in straight from AI, is the one still running on a workaround.</p></div></div>
+</details>
+<details><summary><span class="mt">The Keeper</span><span class="ms">Picking the best photos and telling a story are two different problems.</span><span class="status"><svg aria-hidden="true"><use href="#cup-spill"/></svg>Killed</span></summary>
+<div class="gd"><img src="img/keeper.jpg" alt="The Keeper's landing screen"><div><p>Picks a balanced set from a photo shoot without losing the moments that tell the story.</p><p class="learn">What I learned: it kept returning generic picks. Choosing the best photos and telling a story are two different problems.</p></div></div>
+</details>
 </div>
 </section>
 
@@ -375,7 +430,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <div class="writing b">
 <div class="writing-h"><h2>Writing</h2></div>
 <div class="writing-l">
-<div><span class="lb">Essay · Tzili</span><a class="t" href="tzili.html">M. Zünder, wines + spirits →</a><span>One family sentence, an AI that lies with confidence, and a small ad from 1926.</span></div>
+<div><span class="lb">Essay · Tzili</span><a class="t" href="tzili.html">My great-grandfather sold wine, spirits and tobacco →</a><span>One family sentence, an AI that lies with confidence, and four lines in a 1926 newspaper.</span></div>
 <div><span class="lb">Slides · a cautionary tale</span><a class="t" href="How-YOSSI200-Killed-My-Dream.pdf">How YOSSI200 Killed My Dream →</a><span>The first system I ever built with AI, and how it quietly replaced 100% of my original idea.</span></div>
 </div>
 </div>
