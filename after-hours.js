@@ -1,4 +1,4 @@
-// After Hours. The saved theme is applied by a one-line script in each page's <head>, before paint.
+// After Hours. Uses its own data-after attribute, since hosts and extensions often own data-theme. The saved theme is applied by a one-line script in each page's <head>, before paint.
 (function(){
   var root=document.documentElement, KEY='liranAfter', audio, timer;
   var buttons=document.querySelectorAll('.mode,.switch');
@@ -7,9 +7,9 @@
     ['#built h2','Things I build when nobody asked','Things I build when everybody\u2019s asleep'],
     ['#garage h2','The garage','The garage \u00B7 Still open']
   ];
-  function isNight(){return root.dataset.theme==='night'}
+  function isNight(){return root.dataset.after==='night'}
   function render(on){
-    if(on)root.dataset.theme='night';else delete root.dataset.theme;
+    if(on)root.dataset.after='night';else delete root.dataset.after;
     buttons.forEach(function(b){b.setAttribute('aria-pressed',String(on))});
     texts.forEach(function(t){var e=document.querySelector(t[0]);if(e)e.textContent=on?t[2]:t[1]});
     ['day','night'].forEach(function(m){
