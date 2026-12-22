@@ -14,3 +14,9 @@
 
 ## Copy and content
 - (Liran adds here)
+
+## Brief of Dec 22
+- [x] Shorter hero, numbers above the fold, three lead cases, More work, new CommBox and PRES headlines, 85% explained
+- [x] Tzili essay (tzili.html) with the 1926 ad
+- [ ] Who scored the eval answers (CommBox)
+- [ ] Later: CommBox interaction, animations, fuller Torq story
