@@ -75,6 +75,7 @@ h3{font-size:clamp(24px,2.6vw,30px)}
 /* cases */
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 @media (max-width:900px){.grid2{grid-template-columns:1fr}}
+:is(.grid2,.grid3):has(details[open]){align-items:start}
 .case{display:flex;flex-direction:column}
 .meta{display:flex;flex-wrap:wrap;border-bottom:2px solid var(--rule)}
 .meta>div{padding:12px 18px}.meta>div+div{border-left:2px solid var(--rule)}
@@ -467,5 +468,19 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 
 </main>
 <script src="after-hours.js"></script>
+<script>
+// Opening one card leaves the cards beside it exactly as they were.
+document.querySelectorAll('.grid2,.grid3').forEach(function(g){
+  var tops=g.querySelectorAll('.case>.body');
+  function free(){tops.forEach(function(b){b.style.minHeight=''})}
+  g.addEventListener('click',function(e){
+    if(!e.target.closest('summary')||g.querySelector('details[open]'))return;
+    var h=[].map.call(tops,function(b){return b.getBoundingClientRect().height});
+    tops.forEach(function(b,i){b.style.minHeight=h[i]+'px'});
+  });
+  g.addEventListener('toggle',function(){if(!g.querySelector('details[open]'))free()},true);
+  addEventListener('resize',free);
+});
+</script>
 </body>
 </html>
