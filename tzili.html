@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{if(localStorage.getItem('liranAfter')==='night')document.documentElement.dataset.theme='night'}catch(e){}</script>
 <title>My great-grandfather sold wine, spirits and tobacco · Liran Zehavi</title>
 <meta name="description" content="One family sentence, an AI that lies with confidence, and four lines in a 1926 newspaper.">
 <meta property="og:title" content="My great-grandfather sold wine, spirits and tobacco">
@@ -18,8 +19,8 @@ body{margin:0;background:var(--p);color:var(--g);font-family:'Inter Tight',Inter
 a{color:var(--g)}
 a:focus-visible{outline:3px solid var(--o);outline-offset:3px}
 img{max-width:100%;height:auto;display:block}
-.nav{border-bottom:2px solid var(--g)}
-.nav div{max-width:1240px;margin:0 auto;padding:0 28px;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:800;font-size:16px}
+.nav{border-bottom:2px solid var(--rule)}
+.nav>div{max-width:1240px;margin:0 auto;padding:0 28px;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:800;font-size:16px}
 .nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
 main{max-width:680px;margin:0 auto;padding:56px 24px 80px}
 .lb{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.8;margin:0 0 12px}
@@ -30,13 +31,14 @@ p{margin:0 0 20px}
 blockquote{margin:28px 0;padding:14px 22px 20px;background:var(--t);border-top:8px solid var(--o);font-size:23px;line-height:1.45;font-weight:700}
 figure{margin:44px 0 52px}
 @media (min-width:1000px){figure{margin:56px -90px 60px}}
-figure img{width:100%;border:2px solid var(--g)}
+figure img{width:100%;border:2px solid var(--rule)}
 figcaption{font-size:15px;line-height:1.5;margin-top:10px}
-.end{margin-top:56px;padding-top:20px;border-top:2px solid var(--g);font-weight:800;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.end{margin-top:56px;padding-top:20px;border-top:2px solid var(--rule);font-weight:800;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </style>
+<link rel="stylesheet" href="after-hours.css">
 </head>
 <body>
-<header class="nav"><div><a href="index.html">Liran Zehavi</a><a href="index.html#built">← Side projects</a></div></header>
+<header class="nav"><div><a href="index.html">Liran Zehavi</a><span class="actions"><a href="index.html#built">← Side projects</a><button class="mode" type="button" aria-label="After hours" aria-pressed="false"><svg class="day" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a8 8 0 1 0 10 10Z"/></svg><svg class="night" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button></span></div></header>
 <main>
 <p class="lb">Essay · Tzili · צילי</p>
 <h1>My great‑grandfather sold wine, spirits and tobacco.</h1>
@@ -82,5 +84,6 @@ figcaption{font-size:15px;line-height:1.5;margin-top:10px}
 
 <div class="end"><a href="index.html#built">← Back to side projects</a><a href="https://wa.me/972523528673?text=Hi%20Liran%2C%20I%20just%20saw%20your%20site">Let's talk on WhatsApp →</a></div>
 </main>
+<script src="after-hours.js"></script>
 </body>
 </html>
