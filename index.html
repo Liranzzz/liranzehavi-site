@@ -43,6 +43,7 @@ h3{font-size:clamp(24px,2.6vw,30px)}
 .btn-o{background:var(--o);box-shadow:3px 3px 0 var(--g)}
 .btn-o:hover{box-shadow:1px 1px 0 var(--g);transform:translate(2px,2px)}
 .btn-s{min-height:40px;padding:0 16px;font-size:14px}
+.li{display:inline-flex;align-items:center;gap:8px}
 /* hero */
 .hero{margin-top:40px;display:grid;grid-template-columns:1fr 1.35fr}
 .hero-id{grid-column:1/-1;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;border-bottom:2px solid var(--g)}
@@ -94,7 +95,16 @@ h3{font-size:clamp(24px,2.6vw,30px)}
 .lead h3{font-size:clamp(30px,4vw,46px);grid-column:1/-1}
 .lead .note{grid-row:span 2}
 @media (max-width:900px){.lead .body{grid-template-columns:1fr}.lead .note{grid-row:auto}}
-.also{margin-top:28px}
+.career{margin-top:28px}
+.career-h{padding:14px 18px}
+.crow{display:grid;grid-template-columns:190px 150px 1fr;border-top:2px solid var(--g);align-items:stretch}
+.crow>div{padding:14px 18px}.crow>div+div{border-left:2px solid var(--g)}
+.crow .logo{background:var(--g);color:var(--p);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;letter-spacing:-.01em;text-transform:uppercase;text-align:center}
+.crow .logo img{max-height:34px;max-width:140px;width:auto}
+.cl{display:block;margin-top:4px}
+.cy .vl{white-space:nowrap}
+@media (max-width:700px){.crow{grid-template-columns:120px 1fr}.crow .cy{border-left:2px solid var(--g)}.crow>div:last-child{grid-column:1/-1;border-left:0;border-top:2px dashed rgba(15,74,60,.35)}.crow .logo{font-size:15px}}
+
 .row{display:flex;flex-wrap:wrap;border-top:2px solid var(--g)}
 .row>div{padding:14px 18px}.row>div:first-child{flex:0 0 210px}.row>div+div{border-left:2px solid var(--g);flex:1 1 300px}
 @media (max-width:640px){.row>div:first-child{flex:1 1 100%}.row>div+div{border-left:0;border-top:2px dashed rgba(15,74,60,.35)}}
@@ -161,7 +171,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <nav class="nav-links" aria-label="Sections">
 <a href="#work">Work</a><a href="#built">Built</a><a href="#tools">Tools</a><a href="#garage">Garage</a><a href="#writing">Writing</a><a href="#about">About</a>
 </nav>
-<a class="btn btn-o btn-s" href="Liran-Zehavi-CV.pdf">Download CV</a>
+<a class="btn btn-o btn-s li" href="https://www.linkedin.com/in/liranzehavi/"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none"><rect width="24" height="24" rx="4" fill="currentColor"/><circle cx="7" cy="7.2" r="1.7" fill="#F0EBE1"/><rect x="5.5" y="9.8" width="3" height="8.7" fill="#F0EBE1"/><path d="M10.8 9.8h2.9v1.3c.5-.9 1.6-1.5 2.9-1.5 2.4 0 3.3 1.5 3.3 3.9v5h-3v-4.4c0-1-.3-1.8-1.4-1.8s-1.7.8-1.7 1.8v4.4h-3z" fill="#F0EBE1"/></svg>LinkedIn</a>
 </div>
 </header>
 
@@ -182,7 +192,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <div class="stamp"><span class="lb" style="opacity:1">In product since</span><b>2007</b></div>
 <h1>I get products <span style="white-space:nowrap">unstuck.</span></h1>
 <p class="statement">I'm fascinated by the gap between what people say, what they do, and what they actually need. Some of my best product decisions started with a conversation, a small observation, or a question I couldn't let go of.</p>
-<div class="ctas"><a class="btn btn-o" href="#work">Explore my work</a><a class="btn" href="Liran-Zehavi-CV.pdf">Download CV</a></div>
+<div class="ctas"><a class="btn btn-o" href="#work">Explore my work</a><a class="btn li" href="https://www.linkedin.com/in/liranzehavi/"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none"><rect width="24" height="24" rx="4" fill="currentColor"/><circle cx="7" cy="7.2" r="1.7" fill="#F0EBE1"/><rect x="5.5" y="9.8" width="3" height="8.7" fill="#F0EBE1"/><path d="M10.8 9.8h2.9v1.3c.5-.9 1.6-1.5 2.9-1.5 2.4 0 3.3 1.5 3.3 3.9v5h-3v-4.4c0-1-.3-1.8-1.4-1.8s-1.7.8-1.7 1.8v4.4h-3z" fill="#F0EBE1"/></svg>LinkedIn</a></div>
 </div>
 <div class="hero-foot">The CV has the jobs. This page has what's behind them.</div>
 </section>
@@ -270,12 +280,16 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 
 </div>
 
-<div class="also b">
-<div style="padding:14px 18px"><span class="lb" style="margin:0">Also shipped</span></div>
-<div class="row"><div><span class="vl">Torq</span></div><div>Founding PM, pre-product. A same-day full pivot, the product rebuilt in 90 days, an enterprise deal and a Series B.</div></div>
-<div class="row"><div><span class="vl">fring / GENBAND</span></div><div>Turned a B2C calling app into a B2B2C telco platform. 3M+ paying users, 20+ partners worldwide.</div></div>
-<div class="row"><div><span class="vl">NeoGames</span></div><div>Built mobile from scratch inside a desktop company. Live in 3 months, about 15% of company revenue within a year.</div></div>
-<div class="row"><div><span class="vl">Zlango</span></div><div>Text turned into icons as you type, instead of hunting for them. V1 with one developer in 3 weeks.</div></div>
+<div class="career b">
+<div class="career-h"><span class="lb" style="margin:0">Career</span></div>
+<div class="crow"><div class="logo"><span>CommBox</span></div><div class="cy"><span class="vl">2022–2026</span></div><div><span class="vl">Founding AI PM</span><span class="cl">Built the company's AI layer from scratch: RAG, multi-LLM routing, agent builder, voice, guardrails and evals.</span></div></div>
+<div class="crow"><div class="logo"><span>Torq</span></div><div class="cy"><span class="vl">2020–2022</span></div><div><span class="vl">Founding PM, employee #6</span><span class="cl">Pre-product to Series B. A same-day full pivot and the product rebuilt in 90 days to close an enterprise deal.</span></div></div>
+<div class="crow"><div class="logo"><span>vCita</span></div><div class="cy"><span class="vl">2019–2020</span></div><div><span class="vl">Senior Product &amp; UX Manager</span><span class="cl">Onboarding, engagement and everyday workflows for small-business owners. Two of the case studies above.</span></div></div>
+<div class="crow"><div class="logo"><span>PRES Global</span></div><div class="cy"><span class="vl">2018–2019</span></div><div><span class="vl">Head of Product</span><span class="cl">Ticketing and operations software for theaters, cinemas and amusement parks.</span></div></div>
+<div class="crow"><div class="logo"><span>Ellr</span></div><div class="cy"><span class="vl">2017–2019</span></div><div><span class="vl">Co-founder &amp; VP Product</span><span class="cl">Crash and theft alerts for bikers. Raised €400K, launched on iOS and Android.</span></div></div>
+<div class="crow"><div class="logo"><span>GENBAND · fring</span></div><div class="cy"><span class="vl">2013–2017</span></div><div><span class="vl">Product Manager</span><span class="cl">Turned a B2C calling app into a B2B2C telco platform. 3M+ paying users, 20+ partners worldwide.</span></div></div>
+<div class="crow"><div class="logo"><span>NeoGames</span></div><div class="cy"><span class="vl">2011–2013</span></div><div><span class="vl">Mobile Product Manager</span><span class="cl">Built mobile from scratch inside a desktop company. Live in 3 months, about 15% of company revenue within a year.</span></div></div>
+<div class="crow"><div class="logo"><span>Zlango</span></div><div class="cy"><span class="vl">2007–2011</span></div><div><span class="vl">Product Manager</span><span class="cl">Text turned into icons as you type. V1 with one developer in 3 weeks.</span></div></div>
 </div>
 </section>
 
@@ -374,7 +388,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 
 <footer>
 <span>Liran Zehavi · Even Yehuda · Illustration drawn by AI, approved by me.</span>
-<nav aria-label="Contact"><a href="Liran-Zehavi-CV.pdf">CV</a><a href="https://www.linkedin.com/in/liranzehavi/">LinkedIn</a><a href="https://github.com/Liranzzz">GitHub</a><a href="mailto:liranzzz@gmail.com">liranzzz@gmail.com</a></nav>
+<nav aria-label="Contact"><a class="li" href="https://www.linkedin.com/in/liranzehavi/"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none"><rect width="24" height="24" rx="4" fill="currentColor"/><circle cx="7" cy="7.2" r="1.7" fill="#F0EBE1"/><rect x="5.5" y="9.8" width="3" height="8.7" fill="#F0EBE1"/><path d="M10.8 9.8h2.9v1.3c.5-.9 1.6-1.5 2.9-1.5 2.4 0 3.3 1.5 3.3 3.9v5h-3v-4.4c0-1-.3-1.8-1.4-1.8s-1.7.8-1.7 1.8v4.4h-3z" fill="#F0EBE1"/></svg>LinkedIn</a><a href="https://github.com/Liranzzz">GitHub</a><a href="mailto:liranzzz@gmail.com">liranzzz@gmail.com</a></nav>
 </footer>
 
 </main>
