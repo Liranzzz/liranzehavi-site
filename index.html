@@ -31,6 +31,8 @@ h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.02em;text-transform:uppercase
 h2{font-size:clamp(34px,5vw,52px)}
 h3{font-size:clamp(24px,2.6vw,30px)}
 .sec{margin-top:110px;scroll-margin-top:80px}
+#numbers{scroll-margin-top:84px}
+.focus{margin:14px 0 0;font-weight:700;font-size:16px;line-height:1.45}.focus .lb{margin-bottom:2px}
 .sec-sub{font-size:18px;margin:12px 0 28px;max-width:720px}
 /* nav */
 .nav{position:sticky;top:0;z-index:10;background:var(--p);border-bottom:2px solid var(--rule)}
@@ -89,7 +91,7 @@ h3{font-size:clamp(24px,2.6vw,30px)}
 .note p{margin:0;font-size:19px;line-height:1.5;font-weight:600}
 .lead .body{display:grid;grid-template-columns:1fr 1fr;gap:22px 40px}
 .lead h3{font-size:clamp(30px,4vw,46px);grid-column:1/-1}
-.lead .note{grid-row:span 3;align-self:start}
+.lead .note{grid-row:span 4;align-self:start}
 @media (max-width:900px){.lead .body{grid-template-columns:1fr}.lead .note{grid-row:auto}}
 .more{margin-top:28px}
 .more details{border-top:2px solid var(--rule)}
@@ -227,12 +229,13 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <div class="hero-main">
 <h1>I get products <span style="white-space:nowrap">unstuck.</span></h1>
 <div><p class="who">Senior AI Product Manager, former founder, industrial designer.</p>
-<p class="statement">I've been building products since 2007. Some from scratch, some that needed a new direction. Figuring out which is usually the harder part.</p></div>
-<div class="ctas"><a class="btn btn-o" href="#work">Explore my work</a><a class="btn" href="https://wa.me/972523528673?text=Hi%20Liran%2C%20I%20just%20saw%20your%20site" aria-label="Let's talk on WhatsApp">Let's talk</a></div>
+<p class="statement">I've been building products since 2007. Some from scratch, some that needed a new direction. Figuring out which is usually the harder part.</p>
+<p class="focus"><span class="lb">Focus</span>Enterprise SaaS · AI agents · RAG &amp; evaluation · 0→1</p></div>
+<div class="ctas"><a class="btn btn-o" href="#numbers">Explore my work</a><a class="btn" href="https://wa.me/972523528673?text=Hi%20Liran%2C%20I%20just%20saw%20your%20site" aria-label="Let's talk on WhatsApp">Let's talk</a></div>
 </div>
 </section>
 
-<div class="nums b">
+<div class="nums b" id="numbers">
 <div><span class="num">₪395K</span><span class="vl">New revenue from one AI feature, Conversation Summary</span></div>
 <div><span class="num">₪1.5M</span><span class="vl">Saved per year by a single customer, from that feature alone</span></div>
 <div><span class="num">3 wks</span><span class="vl">Panasonic go-live. Smaller customers used to take 7–9.</span></div>
@@ -252,9 +255,26 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <details class="deep"><summary>What changed my mind</summary>
 <div class="body">
 <div class="note"><span class="lb">Field note 01</span><p>The bottleneck wasn't the model. We kept tweaking prompts. Accuracy wouldn't pass 85% until we upgraded the knowledge base itself. The answers were only as good as what we fed in.</p></div>
-<div><span class="lb">The decision</span><span class="vl" style="font-weight:500">Fix the input, then measure it. Content gets adapted at ingestion, and a live eval turns each customer's 20–200 recurring questions into a test set, with an 85% bar before go-live.</span></div>
-<div><span class="lb">Why 85%</span><span class="vl" style="font-weight:500">Below that, customers wouldn't take it. And it was close enough to reach without holding up the launch. The last 5–7% are edge cases you never fully cover, so I could commit to 95% within nine months, give or take, as content and models kept changing.</span></div>
+<div><span class="lb">The decision</span><span class="vl" style="font-weight:500">We could keep tuning prompts, or fix what the model reads. I chose the content. It gets adapted at ingestion, and a live eval turns each customer's 20–200 recurring questions into a test.</span></div>
+<div><span class="lb">Who decides what's right</span><span class="vl" style="font-weight:500">The customer. They approved the right answers. An LLM judge scored ours against them on five parameters, with accuracy weighing more than half.</span></div>
+<div><span class="lb">Why 85%</span><span class="vl" style="font-weight:500">Below that, customers wouldn't take it. And it was close enough to reach without holding up the launch. The last 5–7% are edge cases you never fully cover. So the target was 95% within nine months, moving with every content and model change.</span></div>
 <div><span class="lb">The result</span><span class="vl" style="font-weight:500">Panasonic, with a 60K-record site crawl, went live in 3 weeks. 14 of the 15 customers in the Early Adopters program I ran hands-on stayed and went live.</span></div>
+</div>
+</details>
+</article>
+
+<article class="case lead b" style="margin-top:28px">
+<div class="meta"><div><span class="lb">Company</span><span class="vl">CommBox · Conversation Summary</span></div><div><span class="lb">Role</span><span class="vl">Founding AI PM</span></div><div><span class="lb">Roadmap</span><span class="vl">Not on it</span></div></div>
+<div class="body scan">
+<h3>Which AI feature will customers actually pay for?</h3>
+<p>Every service agent was writing up every conversation by hand. An hour or more of each shift.</p>
+<div class="out"><span class="num">₪395K</span><span class="vl">in new revenue. One customer alone saves ₪1.5M a year.</span></div>
+</div>
+<details class="deep"><summary>The business behind it</summary>
+<div class="body">
+<div><span class="lb">The problem</span><span class="vl" style="font-weight:500">30–40 minutes of summaries every half shift. Each agent wrote them differently, so whoever picked up the case still had to read the whole conversation.</span></div>
+<div><span class="lb">The decision</span><span class="vl" style="font-weight:500">Start with work every customer already does by hand, not with the smartest demo. A fixed format and clear rules, written for the next person who opens the case, not for the agent who closed it.</span></div>
+<div><span class="lb">The result</span><span class="vl" style="font-weight:500">90,000 summaries in the first three months, during the trial period. Then ₪395K in new revenue, and ₪1.5M a year saved at a single customer.</span></div>
 </div>
 </details>
 </article>
@@ -282,14 +302,14 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <article class="case b">
 <div class="meta"><div><span class="lb">Company</span><span class="vl">vCita · SMB CRM</span></div><div><span class="lb">Role</span><span class="vl">Product &amp; UX</span></div><div><span class="lb">Budget</span><span class="vl">5 dev days</span></div></div>
 <div class="body scan">
-<h3>Quick actions for a quick start</h3>
+<h3>Why did customers with personal onboarding leave more often?</h3>
 <p>About 65% of new customers barely used the product in their first six months, then cancelled.</p>
 <div class="out"><span class="num">+12%</span><span class="vl">engagement for new customers in their first week</span></div>
 </div>
 <details class="deep"><summary>What changed my mind</summary>
 <div class="body">
 <img class="shot contain" src="img/vcita-quick-actions.jpg" alt="The vCita quick actions menu, collapsed and expanded, in the navigation panel">
-<div class="note"><span class="lb">Field note 03</span><p>We assumed personal onboarding by customer success was the safety net. The data said otherwise: customers onboarded by CS churned about 13% more than those who onboarded themselves. They'd watched someone else use the product, then didn't know where to start.</p></div>
+<div class="note"><span class="lb">Field note 03</span><p>We assumed personal onboarding by customer success was the safety net. The data said otherwise: customers onboarded by CS churned about 13% more than those who onboarded themselves. That's a correlation, not proof. My read: they'd watched someone else use the product, then didn't know where to start alone.</p></div>
 <div><span class="lb">The decision</span><span class="vl" style="font-weight:500">No new features, no UI redesign. One quick-actions menu reachable from any screen: 6 most-used actions, 3 power-user actions, 3 pro features nobody knew existed.</span></div>
 <div><span class="lb">The result</span><span class="vl" style="font-weight:500">+12% engagement for new customers in week one. −6% support calls. +5% use of advanced features.</span></div>
 </div>
@@ -300,13 +320,35 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 
 <div class="more b">
 <div class="career-h"><span class="lb" style="margin:0">More work</span></div>
+<details><summary><span class="mt">When does an AI feature cost too much to ship?</span><span class="ms">CommBox Voice. I built the calculator, then I said wait.</span></summary>
+<article class="case">
+<div class="meta"><div><span class="lb">Company</span><span class="vl">CommBox · Voice AI</span></div><div><span class="lb">Role</span><span class="vl">Founding AI PM</span></div></div>
+<div class="body">
+<div><span class="lb">The problem</span><span class="vl" style="font-weight:500">A voice agent in Hebrew, before there was a good Hebrew voice-to-voice model. So every minute of a call went through three paid steps: speech to text, AI, and back to speech.</span></div>
+<div class="note"><span class="lb">Field note 04 · What changed my mind</span><p>I built a cost calculator and ran a large customer through it. About $30K a month. The hard problem wasn't the technology. It was the bill.</p></div>
+<div><span class="lb">The decision</span><span class="vl" style="font-weight:500">Postpone that go-live until there's a cheaper way. Keep the process deterministic wherever possible, and use AI only where nothing else will do.</span></div>
+<div><span class="lb">The result</span><span class="vl" style="font-weight:500">Medical customers went live with a narrow version: the AI answers, then passes the call to a person or texts the right link. Not full conversations. On purpose.</span></div>
+</div>
+</article>
+</details>
+<details><summary><span class="mt">What do you do when your heaviest user disagrees with you?</span><span class="ms">CommBox. One hour a week, no escalation.</span></summary>
+<article class="case">
+<div class="meta"><div><span class="lb">Company</span><span class="vl">CommBox · Automation studio</span></div><div><span class="lb">With</span><span class="vl">Head of automation projects</span></div></div>
+<div class="body">
+<div><span class="lb">The problem</span><span class="vl" style="font-weight:500">The person who used my product the most sat inside the company. We disagreed on a lot, and disagreements kept going straight up to management.</span></div>
+<div class="note"><span class="lb">Field note 05 · What changed my mind</span><p>He couldn't see what customers were telling me. And I was missing what hurt him in the product every day.</p></div>
+<div><span class="lb">The decision</span><span class="vl" style="font-weight:500">One hour a week, just the two of us, over a beer or a coffee. Everything that bothers him goes on the table. No escalation, no threats.</span></div>
+<div><span class="lb">The result</span><span class="vl" style="font-weight:500">The tension dropped and the product moved. He understood where it was going. I understood what was broken for him.</span></div>
+</div>
+</article>
+</details>
 <details><summary><span class="mt">The 8-second client picker</span><span class="ms">vCita. The feature wasn't missing. It was invisible.</span></summary>
 <article class="case">
 <div class="meta"><div><span class="lb">Company</span><span class="vl">vCita · SMB CRM</span></div><div><span class="lb">Role</span><span class="vl">Product &amp; UX</span></div><div><span class="lb">Budget</span><span class="vl">5 days</span></div></div>
 <div class="body">
 <img class="shot contain" src="img/vcita-client-picker.jpg" alt="Three versions of the new mobile client picker in vCita">
 <div><span class="lb">The problem</span><span class="vl" style="font-weight:500">Every action starts with picking a client. The list took 8 seconds to load, and search only found exact matches.</span></div>
-<div class="note"><span class="lb">Field note 04 · What changed my mind</span><p>"Create client" existed, but people closed the dialog and created the client somewhere else in the system. The feature wasn't missing. It was invisible.</p></div>
+<div class="note"><span class="lb">Field note 06 · What changed my mind</span><p>"Create client" existed, but people closed the dialog and created the client somewhere else in the system. The feature wasn't missing. It was invisible.</p></div>
 <div><span class="lb">The decision</span><span class="vl" style="font-weight:500">Small fixes before the big redesign: better search, "create client" right under the search line, a "recently active" list reused at zero dev cost, and the full list loading in the background.</span></div>
 <div><span class="lb">The result</span><span class="vl" style="font-weight:500">8s → about 1s. Creating a client went from 7% to 28% of picker actions.</span></div>
 </div>
@@ -317,7 +359,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <div class="meta"><div><span class="lb">Company</span><span class="vl">Ellr · IoT, co-founder</span></div><div><span class="lb">Role</span><span class="vl">UX &amp; research</span></div><div><span class="lb">Shipped</span><span class="vl">2018</span></div></div>
 <div class="body">
 <div><span class="lb">The problem</span><span class="vl" style="font-weight:500">A crash and theft alert app for bikers needs a community around it. We had no budget for heavy servers, and most riders had no contacts on the app.</span></div>
-<div class="note"><span class="lb">Field note 05 · What changed my mind</span><p>We built groups. The riders we tested with didn't want them. They were afraid of notification spam, and afraid that too many alerts would make people ignore the real emergency.</p></div>
+<div class="note"><span class="lb">Field note 07 · What changed my mind</span><p>We built groups. The riders we tested with didn't want them. They were afraid of notification spam, and afraid that too many alerts would make people ignore the real emergency.</p></div>
 <div><span class="lb">The decision</span><span class="vl" style="font-weight:500">Drop the groups. The app builds a temporary community at the moment of an alert, from riders within 20 km, and dissolves it when the alert ends.</span></div>
 <div><span class="lb">The result</span><span class="vl" style="font-weight:500">Zero setup, no irrelevant alerts, shorter time to market. Launched on the App Store and Google Play. Ellr raised €400K.</span></div>
 </div>
@@ -328,7 +370,7 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}
 <div class="meta"><div><span class="lb">Type</span><span class="vl">Discovery · Infrastructure</span></div><div><span class="lb">Method</span><span class="vl">Mental-model interviews</span></div></div>
 <div class="body">
 <div><span class="lb">The problem</span><span class="vl" style="font-weight:500">I knew nothing about site reliability. So I interviewed SREs about why they act, not what they want: what they hear, say, think and do.</span></div>
-<div class="note"><span class="lb">Field note 06 · What changed my mind</span><p>"Good monitoring is boring." Their success is a non-event. Systems reward the hero who fixes the incident, not the gardener who prevented it. They don't want more control. They want fewer decisions.</p></div>
+<div class="note"><span class="lb">Field note 08 · What changed my mind</span><p>"Good monitoring is boring." Their success is a non-event. Systems reward the hero who fixes the incident, not the gardener who prevented it. They don't want more control. They want fewer decisions.</p></div>
 <div><span class="lb">How I use it</span><span class="vl" style="font-weight:500">A filter for every AI and automation feature since: does it cut the number of times a human has to step in, or does it just look reassuring?</span></div>
 </div>
 </article>
